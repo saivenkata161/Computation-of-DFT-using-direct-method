@@ -53,14 +53,15 @@ subplot(2,2,4); plot2d3(n2, real(y)); xlabel("Time (n)"); ylabel("Amplitude"); t
 
 
 ### CALCULATIONS:
-<img width="1280" height="976" alt="image" src="https://github.com/user-attachments/assets/48b33e07-a06f-43f2-af09-0e4de3fe72dd" />
 <img width="2133" height="3315" alt="image" src="https://github.com/user-attachments/assets/62193d4a-49b8-41ba-b671-9b80906db9dc" />
 <img width="2160" height="3206" alt="image" src="https://github.com/user-attachments/assets/2a8be78b-f608-4f53-b569-b6996e5cec26" />
+<img width="2160" height="3268" alt="image" src="https://github.com/user-attachments/assets/5d9470c7-fc49-4a86-967f-03b42a48542d" />
 <img width="2160" height="3840" alt="image" src="https://github.com/user-attachments/assets/63e3c6f6-d81a-4657-b61a-57e0a88cdc68" />
 
 ### SAMPLE OUTPUT:
-<img width="2160" height="3268" alt="image" src="https://github.com/user-attachments/assets/4a09f9a6-aa35-46f2-be44-45e8c599ad32" />
 
+
+<img width="1280" height="976" alt="image" src="https://github.com/user-attachments/assets/bdfb0614-2c6d-47f5-91bc-c792e293a825" />
 
 
 ## RESULT:
